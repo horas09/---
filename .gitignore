@@ -1,0 +1,10 @@
+build/
+dist/
+.idea/
+__pycache__/
+.vscode/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.spec
